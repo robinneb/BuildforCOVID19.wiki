@@ -22,4 +22,18 @@ Profile consists of their EID, address, email, point of contact, physical mail l
 NGOs set up their profile with their location, their address, their shipper of choice; 
 Inventory profile  - product SKU, IBSN, color, size, quantity, description, photo; how soon can ship
 
+Have there be a quick purchase option - 
+When a match is made, the app will automate the process to eliminate extra time and steps. 
+
+When there's a match of 100% of your needs, there will be a 1-2 tap process to set the order
+This can be done via SMS or through the web app's notifications
+
+User has to have access to a mobile browser in order to set up a profile but from there the information can be delivered via SMS or web-app notifications. 
+
+Will use the following FB access -   
+Facebook Messenger
+Facebook chat-bot?
+Profile (Add FB members as a group, everyone gets notified when more materials have been ordered)
+Nurses get to report into the group what they see them needing soon - its unstructured messaging that will be used ot deliver structured data recommendations to procurement. 
+
 
